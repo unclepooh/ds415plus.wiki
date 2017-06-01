@@ -1,1 +1,1 @@
-* [Gitlab Installation Guide](gitlab_install)
+* [Gitlab Installation Guide](Gitlab-Installation-Guide)
